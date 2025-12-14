@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated UI Elements</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <h1 class="title clickable-animation" data-animation="title">Animated Interface</h1>
+            <p class="subtitle clickable-animation" data-animation="subtitle">Hover and click to explore</p>
+        </header>
+
+        <section class="cards">
+            <div class="card clickable-animation" data-color="purple" data-animation="card">
+                <div class="card-icon clickable-animation" data-animation="bounce">🚀</div>
+                <h3>Launch</h3>
+                <p>Smooth transitions</p>
+            </div>
+            
+            <div class="card clickable-animation" data-color="blue" data-animation="card">
+                <div class="card-icon clickable-animation" data-animation="bounce">⚡</div>
+                <h3>Speed</h3>
+                <p>Lightning fast</p>
+            </div>
+            
+            <div class="card clickable-animation" data-color="green" data-animation="card">
+                <div class="card-icon clickable-animation" data-animation="bounce">✨</div>
+                <h3>Magic</h3>
+                <p>Beautiful effects</p>
+            </div>
+        </section>
+
+        <section class="interactive">
+            <button class="pulse-btn clickable-animation" data-animation="pulse">Pulse Button</button>
+            <div class="floating-shapes">
+                <div class="shape circle clickable-animation" data-animation="float"></div>
+                <div class="shape square clickable-animation" data-animation="float"></div>
+                <div class="shape triangle clickable-animation" data-animation="float"></div>
+            </div>
+        </section>
+
+        <div class="loading-bar clickable-animation" data-animation="loading">
+            <div class="progress"></div>
+        </div>
+        
+        <div class="image-container">
+            <canvas id="imageCanvas" width="300" height="200"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

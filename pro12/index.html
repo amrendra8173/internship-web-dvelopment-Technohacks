@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Wireless Headphones - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="product">
+            <div class="product-image">
+                <div class="badge">Best Seller</div>
+                <img src="https://via.placeholder.com/400x400/1a1a1a/ffffff?text=🎧" alt="Premium Wireless Headphones">
+                <div class="image-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="product-details">
+                <div class="brand">TechAudio Pro</div>
+                <h1>Premium Wireless Headphones</h1>
+                <div class="rating">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="rating-text">(4.5/5) 2,847 reviews</span>
+                </div>
+                <div class="price-section">
+                    <span class="original-price">$149.99</span>
+                    <span class="current-price">$99.99</span>
+                    <span class="discount">33% OFF</span>
+                </div>
+                <p class="description">Experience premium sound quality with our flagship wireless headphones featuring active noise cancellation, 30-hour battery life, and crystal-clear audio. Perfect for music enthusiasts and professionals.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-volume-up"></i>
+                        <span>Active Noise Cancellation</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-battery-full"></i>
+                        <span>30-Hour Battery</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bluetooth-b"></i>
+                        <span>Bluetooth 5.0</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Free Shipping</span>
+                    </div>
+                </div>
+                <div class="quantity">
+                    <label>Quantity:</label>
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="changeQuantity(-1)">-</button>
+                        <span class="qty-display">1</span>
+                        <button class="qty-btn" onclick="changeQuantity(1)">+</button>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="buy-btn primary">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add to Cart
+                    </button>
+                    <button class="buy-btn secondary">
+                        <i class="fas fa-heart"></i>
+                        Wishlist
+                    </button>
+                </div>
+                <div class="guarantee">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>30-day money-back guarantee</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        let quantity = 1;
+        function changeQuantity(change) {
+            quantity = Math.max(1, quantity + change);
+            document.querySelector('.qty-display').textContent = quantity;
+        }
+    </script>
+</body>
+</html>
